@@ -1,0 +1,9 @@
+sources:
+  - name: staging
+    database: AWS_SF_DBT  
+    schema: staging  
+    tables:
+      - name: listings
+      - name: bookings
+      - name: hosts
+
